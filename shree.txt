@@ -4,3 +4,4 @@ git commit -m "adding file"
 git pull origin main
 git push origin main
 git log -- oneline
+git log --graph
